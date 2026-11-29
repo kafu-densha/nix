@@ -146,5 +146,12 @@ in
 
       fontDir.enable = true;
     };
+
+    # boot screen
+    boot.plymouth = {
+      enable = true;
+      theme = "breeze";
+      logo = ./nixos-logo.png;
+    };
   };
 }
