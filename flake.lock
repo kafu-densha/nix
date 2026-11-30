@@ -99,17 +99,17 @@
         ]
       },
       "locked": {
-        "lastModified": 1795675255,
-        "narHash": "sha256-AfkmH3qMBWgPXs4MLTgZ6ibrtGc3Nh+4/+kqBBXbaBY=",
-        "owner": "cosmic-nightlight",
-        "repo": "cosmic-nightlight",
-        "rev": "b453944a70fcfa58f6af44a24b300171b56a946c",
+        "lastModified": 1796014324,
+        "narHash": "sha256-Mpqhnc0lSqtju1ReNk05gbxqHM5ZtUD1qc1XJwuhf6g=",
+        "owner": "kafu-densha",
+        "repo": "cosmic-ext-nightlight",
+        "rev": "2bbee132994092bb6c848617267442a55b164acf",
         "type": "github"
       },
       "original": {
-        "owner": "cosmic-nightlight",
-        "ref": "nightly",
-        "repo": "cosmic-nightlight",
+        "owner": "kafu-densha",
+        "ref": "asahi-ctm-support",
+        "repo": "cosmic-ext-nightlight",
         "type": "github"
       }
     },

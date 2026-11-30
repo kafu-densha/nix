@@ -50,7 +50,8 @@
     enable = true;
     cosmic.enable = true;
   };
-  programs.cosmic-nightlight.enable = true;
+
+  programs.cosmic-ext-nightlight.enable = true;
 
   # mount nfs
   fileSystems = {

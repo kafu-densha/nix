@@ -75,7 +75,7 @@
       flake = false;
     };
     cosmic-nightlight = {
-      url = "github:cosmic-nightlight/cosmic-nightlight/nightly";
+      url = "github:kafu-densha/cosmic-ext-nightlight/asahi-ctm-support";
       inputs.nixpkgs.follows = "nixpkgs";
     };
     steam-asahi = {
