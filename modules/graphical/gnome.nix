@@ -46,25 +46,6 @@ let
 in
 {
   config = lib.mkIf (cfg.enable && cfg.gnome.enable) {
-    # overlay to fix copyous (see nixpkgs pr #545762)
-    nixpkgs.overlays = [
-      (self: super: {
-        gnomeExtensions = super.gnomeExtensions // {
-          copyous = super.gnomeExtensions.copyous.overrideAttrs (oldAttrs: {
-            buildInputs = (builtins.filter (p: p.pname or "" != "libgda6") (oldAttrs.buildInputs or [ ])) ++ [
-              self.libgda5
-            ];
-            preInstall = ''
-              sed -i "1i import GIRepository from 'gi://GIRepository';\nGIRepository.Repository.dup_default().prepend_search_path('${self.libgda5}/lib/girepository-1.0');\nGIRepository.Repository.dup_default().prepend_search_path('${super.gsound}/lib/girepository-1.0');\n" lib/preferences/dependencies/dependencies.js
-              sed -i "1i import GIRepository from 'gi://GIRepository';\nGIRepository.Repository.dup_default().prepend_search_path('${self.libgda5}/lib/girepository-1.0');\n" lib/database/entryTracker.js
-              sed -i "1i import GIRepository from 'gi://GIRepository';\nGIRepository.Repository.dup_default().prepend_search_path('${super.gsound}/lib/girepository-1.0');\n" lib/common/sound.js
-              sed -i "1i import GIRepository from 'gi://GIRepository';\nGIRepository.Repository.dup_default().prepend_search_path('${super.gsound}/lib/girepository-1.0');\n" lib/preferences/general/feedbackSettings.js
-            '';
-          });
-        };
-      })
-    ];
-
     # gnome
     services.displayManager.gdm.enable = true;
     services.desktopManager.gnome.enable = true;
