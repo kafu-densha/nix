@@ -32,11 +32,7 @@
   networking.hostName = "hikari";
 
   networking = {
-    networkmanager.wifi.backend = "iwd";
-    wireless = {
-      enable = lib.mkForce false;
-      iwd.enable = true;
-    };
+    wireless.enable = true;
     hostId = "a1f88db0";
   };
 
@@ -86,6 +82,11 @@
       "gtk+".broken = "warn";
     };
   };
+
+  boot.plymouth.extraConfig = ''
+    [Daemon]
+    DeviceScale=2
+  '';
 
   system.stateVersion = "26.11";
 }
