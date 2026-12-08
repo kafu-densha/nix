@@ -153,5 +153,11 @@ in
       theme = "breeze";
       logo = ./nixos-logo.png;
     };
+
+    # flutter build stuff
+    users.users.elenah.extraGroups = [
+      "kvm"
+      "adbusers"
+    ];
   };
 }
