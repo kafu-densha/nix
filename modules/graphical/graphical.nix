@@ -154,6 +154,8 @@ in
       logo = ./nixos-logo.png;
     };
 
+    boot.loader.timeout = 0;
+
     # flutter build stuff
     users.users.elenah.extraGroups = [
       "kvm"
