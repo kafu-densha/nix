@@ -24,8 +24,7 @@
 
   boot.kernelParams = [ "appledrm.show_notch=1" ]; # show notch
 
-  # FIXME: disable zfs until supported on kernel 7.3
-  # boot.supportedFilesystems = [ "zfs" ]; # enable zfs support
+  boot.supportedFilesystems = [ "zfs" ]; # enable zfs support
 
   zramSwap.enable = true;
 
