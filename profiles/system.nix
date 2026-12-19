@@ -32,6 +32,7 @@
   # main user setup
   age.secrets.elenah-password-hash.rekeyFile = ../secrets/master-keyed/elenah-password-hash.age;
   users.users.elenah = {
+    description = "Elena Haug";
     isNormalUser = true;
     extraGroups = [
       "wheel"
