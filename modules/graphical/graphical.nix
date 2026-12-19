@@ -69,7 +69,6 @@ in
       jellyfin-desktop
       transmission_4-gtk
       gimp
-      davinci-resolve
       prusa-slicer
       bitwarden-desktop
       graphite

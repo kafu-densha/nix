@@ -81,6 +81,8 @@
     winetricks
     protontricks
 
+    davinci-resolve
+
     apfs-fuse
 
     # add wake-in script
