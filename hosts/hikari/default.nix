@@ -87,5 +87,8 @@
     DeviceScale=2
   '';
 
+  # allow user access to network settings
+  users.users.elenah.extraGroups = [ "networkmanager" ];
+
   system.stateVersion = "26.11";
 }
