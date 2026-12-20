@@ -552,8 +552,8 @@
       },
       "original": {
         "owner": "nix-community",
-        "ref": "main",
         "repo": "nixos-apple-silicon",
+        "rev": "6240823cc347dc471b2e900eafdf0253bd2f7e26",
         "type": "github"
       }
     },
