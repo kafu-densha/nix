@@ -56,7 +56,7 @@ in
       gparted
       vesktop
       obsidian
-      spotify
+      spotifast
       google-chrome
       osu-lazer
       signal-desktop
