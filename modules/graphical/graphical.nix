@@ -32,6 +32,9 @@ in
     # custom ssh askpass
     ssh-askpass.enable = true;
 
+    # berkeley vpn
+    programs.globalprotect-openconnect.enable = true;
+
     # fix gstreamer plugins for nautilus
     environment.sessionVariables.GST_PLUGIN_SYSTEM_PATH_1_0 =
       lib.makeSearchPathOutput "lib" "lib/gstreamer-1.0"
