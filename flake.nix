@@ -87,6 +87,10 @@
       inputs.nixpkgs.follows = "nixpkgs";
       inputs.treefmt-nix.follows = "treefmt-nix";
     };
+    globalprotect-openconnect = {
+      url = "github:yuezk/GlobalProtect-openconnect";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
   };
 
   outputs =
@@ -109,6 +113,7 @@
       nixos-apple-silicon,
       cosmic-nightlight,
       steam-asahi,
+      globalprotect-openconnect,
       ...
     }@inputs:
     let
@@ -168,6 +173,7 @@
               disko.nixosModules.disko
               nix-index-database.nixosModules.default
               home-manager.nixosModules.home-manager
+              globalprotect-openconnect.nixosModules.default
               (hmOptions hmConfig)
             ]
             ++ extraModules;
