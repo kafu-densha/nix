@@ -1,4 +1,5 @@
 {
+  pkgs,
   lib,
   ...
 }:
@@ -89,6 +90,22 @@
 
   # allow user access to network settings
   users.users.elenah.extraGroups = [ "networkmanager" ];
+
+  systemd.services.brcmfmac-fix = {
+    description = "Reload brcmfmac driver after startup";
+    wantedBy = [ "multi-user.target" ];
+    after = [ "systemd-modules-load.service" ];
+    path = [ pkgs.kmod ];
+    serviceConfig = {
+      Type = "oneshot";
+      RemainAfterExit = true;
+    };
+    script = ''
+      rmmod brcmfmac_wcc || true
+      rmmod brcmfmac || true
+      modprobe brcmfmac
+    '';
+  };
 
   system.stateVersion = "26.11";
 }
