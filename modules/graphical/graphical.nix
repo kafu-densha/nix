@@ -91,6 +91,7 @@ in
       yubioath-flutter
       qgis
       calibre
+      librecad
 
       # FIXME: removed due to build failure
       # aseprite

@@ -168,6 +168,13 @@
               disko.nixosModules.disko
               nix-index-database.nixosModules.default
               home-manager.nixosModules.home-manager
+              (_: {
+                nixpkgs.overlays = [
+                  (final: _prev: {
+                    librecad = final.callPackage ./pkgs/librecad-alpha.nix { };
+                  })
+                ];
+              })
               (hmOptions hmConfig)
             ]
             ++ extraModules;
