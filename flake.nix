@@ -249,6 +249,7 @@
         modules = [
           ./profiles/essential.nix
           ./home/config.nix
+          ./home/neovim/default.nix
           ./home/gui.nix
           ./hosts/ocf/desktop.nix
           nixvim.homeModules.nixvim
