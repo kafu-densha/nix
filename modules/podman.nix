@@ -24,6 +24,18 @@ in
     users.users.elenah = {
       extraGroups = [ "podman" ];
       linger = true;
+      subUidRanges = [
+        {
+          startUid = 100000;
+          count = 1000000;
+        }
+      ];
+      subGidRanges = [
+        {
+          startGid = 100000;
+          count = 1000000;
+        }
+      ];
     };
   };
 }
