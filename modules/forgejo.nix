@@ -28,6 +28,7 @@ in
       enable = true;
       lfs.enable = true;
       settings = {
+        DEFAULT.APP_NAME = "Forgejo";
         server = {
           DOMAIN = publicURL;
           ROOT_URL = "https://${srv.DOMAIN}/";
