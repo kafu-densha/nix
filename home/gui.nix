@@ -51,4 +51,48 @@
       };
     };
   };
+
+  programs.thunderbird = {
+    enable = true;
+    profiles.default = {
+      isDefault = true;
+      unifiedFolders.enable = true;
+    };
+  };
+
+  accounts.email.accounts.main = {
+    address = "elena@elena.sh";
+    userName = "elena@elena.sh";
+    realName = "Elena Haug";
+    aliases = [
+      "kafu@kafu.observer"
+    ];
+    imap = {
+      host = "imap.mail.me.com";
+      port = 993;
+    };
+    smtp = {
+      host = "smtp.mail.me.com";
+      port = 587;
+      tls.useStartTls = true;
+    };
+    primary = true;
+    thunderbird.enable = true;
+  };
+
+  accounts.email.accounts.berkeley = {
+    address = "elenahaug@berkeley.edu";
+    userName = "elenahaug@berkeley.edu";
+    realName = "Elena Haug";
+    flavor = "gmail.com";
+    thunderbird.enable = true;
+  };
+
+  accounts.email.accounts.ocf = {
+    address = "elenah@ocf.berkeley.edu";
+    userName = "elenah@ocf.berkeley.edu";
+    realName = "Elena Haug";
+    flavor = "gmail.com";
+    thunderbird.enable = true;
+  };
 }

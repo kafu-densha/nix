@@ -145,6 +145,13 @@ in
       fontDir.enable = true;
     };
 
+    # thunderbird mail - more conf in home.nix
+    programs.thunderbird = {
+      enable = true;
+      languagePacks = [ "en-US" ];
+      policies.DisableTelemetry = true;
+    };
+
     # boot screen
     boot.plymouth = {
       enable = true;
