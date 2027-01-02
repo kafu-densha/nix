@@ -67,7 +67,7 @@
       flake = false;
     };
     nixos-apple-silicon = {
-      url = "github:nix-community/nixos-apple-silicon/e5d94979fb391482fa77bfc644cd4ead7cf256e8";
+      url = "github:nix-community/nixos-apple-silicon/main";
       inputs.nixpkgs.follows = "nixpkgs";
     };
     wallpaper = {
